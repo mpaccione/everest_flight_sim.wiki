@@ -8,34 +8,6 @@ I then considered how I could recreate Everest and the surrounding landscapes. I
 
 Using Three.js and some client side Javascript skills I've set out to create this project to the best of my abilities.
 
-# Flight Debugger Wireframe
-
-```
-Branch: flight-debugger-wireframe
-```
-
-Basic wireframe simulator I built to create and test the logic/physics for the application.
-
-
-# Flight Debugger Simulation
-
-```
-Branch: flight-debugger-simulation
-```
-
-More complete testing simulator featuring generated terrain, 3D orientation model, and perspective camera.
- 
-![Flight Debugger Simulation Preview Image](https://github.com/mpaccione/everest_flight_sim/blob/flight-debugger-simulation/flight-debugger-simulation-preview.png?raw=true)
-
-# Master
-
-```
-Branch: master
-```
-
-Game/Simulator I have built to the best of my abilities. Recreating the logic to simulate a helicopter is incredible math and physic intensive. My initial approach is to create a basic more arcade style logic from a basic understanding of vectors, velocity, acceleration, mass, gravity, force, pitch, roll, and yaw. Looks like those high school physics classes paid off :)
-
-
 # Contribute
 
 If you would like to help with either the visual aspects/performance/math simulations please use the github repo features like normal. Your help is much appreciated.
